@@ -1,0 +1,27 @@
+@"
+# Node
+/backend/node_modules/
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.vite/
+
+# Editor/OS
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+
+# Env
+.env
+*.env.local
+*.env.development.local
+*.env.production.local
+
+# DB (keep schema/seed only, ignore local sqlite file)
+db/*.sqlite
+db/*.db
+
+# Videos & big binaries (demo video link only)
+docs/**/*.mp4
+docs/**/*.mov
+"@ | Out-File -Encoding utf8 .gitignore
